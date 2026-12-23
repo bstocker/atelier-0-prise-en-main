@@ -13,7 +13,7 @@ Deux mots à connaître :
 
 1. Connectez-vous à GitHub.
 2. En haut de la page de cet atelier, cliquez sur **Use this template**, puis **Create a new repository**.
-3. Donnez-lui un nom, par exemple `mon-atelier-0`, choisissez **Private**, puis validez. Vous avez maintenant votre propre copie.
+3. Donnez-lui un nom, par exemple `mon-atelier-0`, choisissez **Public**, puis validez. Vous avez maintenant votre propre copie.
 4. Dans votre copie, cliquez sur le bouton vert **Code**, puis sur l'onglet **Codespaces**, puis sur **Create codespace on main**.
 5. Patientez. La première ouverture peut prendre quelques minutes.
 
