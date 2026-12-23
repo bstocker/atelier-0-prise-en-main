@@ -46,15 +46,15 @@ Deux mots à connaître :
 ## Étape 4 : trouver le défaut de sécurité
 
 1. Sur la page de l'usine, cliquez sur **Arrêter**, puis sur **Démarrer**.
-2. Répondez à ces questions :
-   - L'usine vous a-t-elle demandé qui vous êtes ?
-   - Dans une vraie usine, que se passerait-il si n'importe qui pouvait ouvrir cette page ?
+2. Dans Codespaces, ouvrez le fichier `REPONSES.md` dans la liste de gauche.
+3. Répondez aux **questions 1 et 2**, directement dans ce fichier. Il s'enregistre tout seul.
 
 ## Étape 5 : corriger le défaut
 
 1. Dans `reglages.ini`, ajoutez un code après `code_operateur =`, par exemple `code_operateur = tapis-42`. N'utilisez jamais un de vos vrais mots de passe.
 2. Sur la page de l'usine, essayez d'arrêter le convoyeur **sans** le code.
 3. Essayez de nouveau **avec** le code.
+4. Répondez à la **question 3** dans `REPONSES.md`.
 
 ✅ Sans le code, l'ordre est refusé. Avec le code, il est accepté.
 
@@ -69,16 +69,16 @@ Vous allez utiliser **git**, l'outil qui suit les modifications des fichiers.
    git status
    ```
 
-   Le fichier `reglages.ini` apparaît comme modifié (*modified*).
+   Les fichiers `reglages.ini` et `REPONSES.md` apparaissent comme modifiés (*modified*).
 
 3. Tapez ces trois commandes, une par une, en appuyant sur Entrée après chacune :
 
    ```
-   git add reglages.ini
+   git add reglages.ini REPONSES.md
    ```
 
    ```
-   git commit -m "Ajout du code opérateur"
+   git commit -m "Code opérateur et réponses"
    ```
 
    ```
@@ -87,15 +87,13 @@ Vous allez utiliser **git**, l'outil qui suit les modifications des fichiers.
 
 | Commande | Ce qu'elle fait |
 |---|---|
-| `git add` | Choisit le fichier à enregistrer. |
-| `git commit` | Enregistre la modification avec un message qui l'explique. |
+| `git add` | Choisit les fichiers à enregistrer. |
+| `git commit` | Enregistre les modifications avec un message qui les explique. |
 | `git push` | Envoie l'enregistrement sur GitHub. |
 
 4. Retournez sur la page de votre copie, dans GitHub, et actualisez-la.
 
-✅ Votre message apparaît à côté du fichier `reglages.ini`.
-
-**Dernière question :** votre code est maintenant lisible par toute personne qui a accès à cette copie. Est-ce une bonne idée de garder un vrai mot de passe à cet endroit ?
+✅ Votre message apparaît à côté des fichiers `reglages.ini` et `REPONSES.md`. Cliquez sur `REPONSES.md` pour relire vos réponses.
 
 ## Étape 7 : éteindre votre espace de travail
 

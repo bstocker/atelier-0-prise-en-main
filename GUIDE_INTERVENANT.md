@@ -20,17 +20,24 @@ Aucune connaissance en programmation ou en cybersécurité n'est nécessaire. Fa
 | 10 min | Étape 1 | Avancer tous ensemble. C'est l'étape la plus délicate. |
 | 5 min | Étape 2 | Vérifier que chacun voit le convoyeur. |
 | 5 min | Étape 3 | Laisser faire. |
-| 10 min | Étapes 4 et 5 | Lancer la discussion, puis laisser corriger. |
+| 10 min | Étapes 4 et 5 | Laisser répondre dans `REPONSES.md` et corriger le défaut, puis comparer les réponses à l'oral. |
 | 10 min | Étape 6 | Taper les commandes git au tableau, une par une, en même temps que les étudiants. |
 | 5 min | Étape 7 | Vérifier que chacun a arrêté son espace. |
 
+## Lire les réponses des étudiants
+
+Les étudiants répondent dans `REPONSES.md`, puis envoient ce fichier sur GitHub à l'étape 6. Leur copie est privée : vous ne la voyez pas par défaut. Deux possibilités :
+
+- **À l'écran :** passez voir chaque étudiant à la fin de l'étape 6. C'est le plus simple.
+- **À distance :** chaque étudiant vous invite dans sa copie, par **Settings**, **Collaborators**, puis **Add people**, et vous envoie le lien.
+
 ## Réponses attendues
 
-**L'usine demande-t-elle qui vous êtes ?** Non. Toute personne qui atteint la page peut commander le convoyeur.
+**Question 1 : l'usine demande-t-elle qui vous êtes ?** Non. Toute personne qui atteint la page peut commander le convoyeur.
 
-**Que se passerait-il dans une vraie usine ?** Un arrêt de production, des pièces abîmées, ou un accident si la machine redémarre pendant qu'un opérateur intervient dessus. En sécurité industrielle, la protection des personnes et la continuité de la production passent souvent avant la confidentialité.
+**Question 2 : que se passerait-il dans une vraie usine ?** Un arrêt de production, des pièces abîmées, ou un accident si la machine redémarre pendant qu'un opérateur intervient dessus. En sécurité industrielle, la protection des personnes et la continuité de la production passent souvent avant la confidentialité.
 
-**Faut-il garder un vrai mot de passe dans ce fichier ?** Non. Toute personne qui a accès au dépôt peut le lire, et il reste dans l'historique même si on l'efface ensuite. Ici, c'est un code d'exercice.
+**Question 3 : faut-il mettre un vrai mot de passe dans ce fichier ?** Non. Toute personne qui a accès au dépôt peut le lire, et il reste dans l'historique même si on l'efface ensuite. Ici, c'est un code d'exercice.
 
 ## En cas de problème
 
@@ -41,7 +48,7 @@ Aucune connaissance en programmation ou en cybersécurité n'est nécessaire. Fa
 | « La mini-usine tourne déjà » | Elle est lancée dans un autre terminal. Ouvrir directement l'onglet **PORTS**. |
 | Un bandeau rouge signale une erreur de réglage | Corriger `reglages.ini`. La vitesse doit être un nombre entier de 1 à 10. |
 | Le terminal ne réagit pas aux commandes git | L'usine tourne encore. Cliquer dans le terminal et appuyer sur **Ctrl + C**. |
-| `git commit` répond « nothing to commit » ou « no changes added to commit » | Vérifier que `reglages.ini` a bien été modifié, puis refaire `git add reglages.ini` avant `git commit`. |
+| `git commit` répond « nothing to commit » ou « no changes added to commit » | Vérifier que les fichiers ont bien été modifiés, puis refaire `git add reglages.ini REPONSES.md` avant `git commit`. |
 | Un écran de texte s'ouvre après `git commit` | Le message `-m "..."` a été oublié. Fermer cet écran sans rien écrire, puis retaper la commande complète. |
 | L'étudiant a oublié son code | Il est écrit dans `reglages.ini`. |
 | Un fichier est très abîmé | Supprimer la copie et recommencer à l'étape 1. |
