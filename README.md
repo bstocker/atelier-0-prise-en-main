@@ -1,6 +1,6 @@
 # Atelier 0 : piloter une mini-usine
 
-**Durée :** 45 minutes environ. **Niveau :** débutant, aucune connaissance en programmation nécessaire.
+**Durée :** 50 minutes environ. **Niveau :** débutant, aucune connaissance en programmation nécessaire.
 
 Vous allez démarrer une petite usine simulée dans votre navigateur, changer un réglage, puis corriger un premier défaut de sécurité.
 
@@ -60,9 +60,37 @@ Deux mots à connaître :
 
 ## Étape 6 : enregistrer votre travail sur GitHub
 
-1. Dans Codespaces, cliquez à gauche sur l'icône **Source Control** (trois ronds reliés par des traits).
-2. Dans la case **Message**, écrivez `Ajout du code opérateur`.
-3. Cliquez sur **Commit**, puis sur **Sync Changes**.
+Vous allez utiliser **git**, l'outil qui suit les modifications des fichiers.
+
+1. Retournez dans le terminal et appuyez sur **Ctrl + C**. L'usine s'éteint et le terminal est de nouveau disponible.
+2. Regardez ce qui a changé :
+
+   ```
+   git status
+   ```
+
+   Le fichier `reglages.ini` apparaît comme modifié (*modified*).
+
+3. Tapez ces trois commandes, une par une, en appuyant sur Entrée après chacune :
+
+   ```
+   git add reglages.ini
+   ```
+
+   ```
+   git commit -m "Ajout du code opérateur"
+   ```
+
+   ```
+   git push
+   ```
+
+| Commande | Ce qu'elle fait |
+|---|---|
+| `git add` | Choisit le fichier à enregistrer. |
+| `git commit` | Enregistre la modification avec un message qui l'explique. |
+| `git push` | Envoie l'enregistrement sur GitHub. |
+
 4. Retournez sur la page de votre copie, dans GitHub, et actualisez-la.
 
 ✅ Votre message apparaît à côté du fichier `reglages.ini`.
@@ -76,4 +104,4 @@ Deux mots à connaître :
 
 Fermer l'onglet ne suffit pas : l'espace continue de consommer votre temps gratuit jusqu'à son arrêt automatique.
 
-🎉 C'est terminé : vous savez ouvrir l'environnement, lancer un programme, modifier un fichier et enregistrer votre travail.
+🎉 C'est terminé : vous savez ouvrir l'environnement, lancer un programme, modifier un fichier et enregistrer votre travail avec git.

@@ -21,7 +21,7 @@ Aucune connaissance en programmation ou en cybersécurité n'est nécessaire. Fa
 | 5 min | Étape 2 | Vérifier que chacun voit le convoyeur. |
 | 5 min | Étape 3 | Laisser faire. |
 | 10 min | Étapes 4 et 5 | Lancer la discussion, puis laisser corriger. |
-| 5 min | Étape 6 | Refaire la manipulation au tableau. |
+| 10 min | Étape 6 | Taper les commandes git au tableau, une par une, en même temps que les étudiants. |
 | 5 min | Étape 7 | Vérifier que chacun a arrêté son espace. |
 
 ## Réponses attendues
@@ -40,6 +40,9 @@ Aucune connaissance en programmation ou en cybersécurité n'est nécessaire. Fa
 | La page de l'usine ne s'ouvre pas | Vérifier que `python3 usine.py` tourne encore dans le terminal, puis passer par l'onglet **PORTS**. |
 | « La mini-usine tourne déjà » | Elle est lancée dans un autre terminal. Ouvrir directement l'onglet **PORTS**. |
 | Un bandeau rouge signale une erreur de réglage | Corriger `reglages.ini`. La vitesse doit être un nombre entier de 1 à 10. |
+| Le terminal ne réagit pas aux commandes git | L'usine tourne encore. Cliquer dans le terminal et appuyer sur **Ctrl + C**. |
+| `git commit` répond « nothing to commit » ou « no changes added to commit » | Vérifier que `reglages.ini` a bien été modifié, puis refaire `git add reglages.ini` avant `git commit`. |
+| Un écran de texte s'ouvre après `git commit` | Le message `-m "..."` a été oublié. Fermer cet écran sans rien écrire, puis retaper la commande complète. |
 | L'étudiant a oublié son code | Il est écrit dans `reglages.ini`. |
 | Un fichier est très abîmé | Supprimer la copie et recommencer à l'étape 1. |
 
